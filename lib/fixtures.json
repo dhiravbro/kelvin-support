@@ -1,0 +1,80 @@
+[
+  {
+    "ticket": "SR-40087",
+    "status": "scheduled",
+    "visit_date": "2026-12-12",
+    "slot": "14:00-17:00"
+  },
+  {
+    "ticket": "SR-40093",
+    "status": "closed",
+    "visit_date": "2026-12-10",
+    "slot": "10:00-13:00"
+  },
+  {
+    "ticket": "SR-40099",
+    "status": "scheduled",
+    "visit_date": "2026-12-12",
+    "slot": "10:00-13:00"
+  },
+  {
+    "ticket": "SR-40102",
+    "status": "awaiting_part",
+    "visit_date": null,
+    "slot": null
+  },
+  {
+    "ticket": "SR-40112",
+    "status": "scheduled",
+    "visit_date": "2026-12-11",
+    "slot": "10:00-13:00"
+  },
+  {
+    "ticket": "SR-40118",
+    "status": "scheduled",
+    "visit_date": "2026-12-13",
+    "slot": "10:00-13:00"
+  },
+  {
+    "ticket": "SR-40126",
+    "status": "scheduled",
+    "visit_date": "2026-12-12",
+    "slot": "14:00-17:00"
+  },
+  {
+    "ticket": "SR-40130",
+    "status": "unassigned",
+    "visit_date": null,
+    "slot": null
+  },
+  {
+    "ticket": "SR-40133",
+    "status": "scheduled",
+    "visit_date": "2026-12-14",
+    "slot": "14:00-17:00"
+  },
+  {
+    "ticket": "SR-40141",
+    "status": "awaiting_documents",
+    "visit_date": null,
+    "slot": null
+  },
+  {
+    "ticket": "SR-40144",
+    "status": "scheduled",
+    "visit_date": "2026-12-12",
+    "slot": "14:00-17:00"
+  },
+  {
+    "ticket": "SR-40155",
+    "status": "scheduled",
+    "visit_date": "2026-12-15",
+    "slot": "10:00-13:00"
+  },
+  {
+    "ticket": "SR-39877",
+    "status": "closed",
+    "visit_date": "2026-12-04",
+    "slot": "10:00-13:00"
+  }
+]
