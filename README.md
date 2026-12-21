@@ -61,6 +61,28 @@ flowchart LR
 
 The API accepts encoded routing data. See [TICKETS.md](TICKETS.md) for the request format, model thresholds and privacy boundary.
 
+## Operating costs
+
+The only measured usage cost in the current demo is Gemini classification. Hosting, staff time and any future integrations add costs that depend on the account and deployment. **The complete monthly cost cannot be calculated from the available billing data.**
+
+| Component | Cost and assumption |
+|---|---|
+| Gemini Decision 2 | [Google's paid-tier rate](https://aistudio.google.com/docs/pricing#gemini-decision-2) is $0.10 per million input tokens. Shared input is counted once, question instructions also count, and output is billed as zero tokens. |
+| ChatGPT Sites hosting | Traffic and database storage consume a plan-dependent hosting allowance. A Site with a database has a monthly base fee plus storage usage. Check the [Sites pricing and usage documentation](https://learn.chatgpt.com/docs/sites) and account billing for the applicable allowance and overages. |
+| Staff | Human review and follow-up depend on ticket volume, handling time and wages. No staff cost was supplied. |
+| Email, notifications and service-system integration | Not connected in this demo. Provider charges and implementation costs would need separate estimates. |
+| Development, maintenance and monitoring | Depend on the team's time and tooling. Building and editing the Site also uses the applicable ChatGPT or Codex allowance. |
+
+### Example at the supplied inbox volume
+
+The 24-email fictional replay used **11,993 reported input tokens**, or about **500 tokens per request**. At 1,800 emails a week, using 52 weeks divided by 12 months gives **7,800 requests per month**. Assuming one successful model call per request at the same average size:
+
+```text
+7,800 × (11,993 ÷ 24) × $0.10 ÷ 1,000,000 ≈ $0.39 per month
+```
+
+That is an **AI classification estimate**, not the cost of the whole operation. It excludes hosting, staff, taxes, failed or repeated calls, and future integrations. The replay is small and actual request sizes and model usage will vary. The queue's displayed cost uses reported input tokens and can show zero when usage is unavailable, so use provider billing for actual charges. Prices checked 21 December 2026.
+
 ## Run locally
 
 Use Node.js 24 and npm. From the repository root, install dependencies and build the Worker, then apply the local database migrations.
